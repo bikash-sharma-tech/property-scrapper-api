@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+coverage/
+*.log
+frontend/dist/
+backend/dist/
+.env.example

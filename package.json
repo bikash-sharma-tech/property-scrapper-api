@@ -1,0 +1,28 @@
+{
+  "name": "property-scrapper-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "build": "node -e \"console.log('Backend uses runtime JS; no build step required.')\"",
+    "lint": "node -e \"console.log('No backend linter configured yet.')\"",
+    "purge:synthetic-properties": "node src/data/purgeSyntheticProperties.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.15.1",
+    "morgan": "^1.10.0",
+    "openai": "^6.44.0",
+    "playwright": "^1.61.0",
+    "zod": "^3.23.8"
+  }
+}
